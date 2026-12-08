@@ -1,0 +1,2 @@
+dnspython>=2.4
+reportlab>=4.0
