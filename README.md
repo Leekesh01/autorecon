@@ -63,7 +63,7 @@ Use AutoRecon **only** on systems you own or have **explicit written permission*
 ## Installation
 
 ```bash
-git clone https://github.com/[YOUR-USERNAME]/autorecon.git
+git clone https://github.com/Leekesh01/autorecon.git
 cd autorecon
 python -m pip install -r requirements.txt
 ```
