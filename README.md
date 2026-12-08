@@ -339,4 +339,11 @@ Issues and pull requests are welcome. Please keep contributions consistent with 
 
 ---
 
+## Authors
+
+<a href="https://github.com/Leekesh01">Leekesh Suryavanshi</a> & 
+<a href="https://github.com/Leekesh01">Rudransh Sharma</a>
+
+---
+
 *For authorized security assessment and educational use only.*
