@@ -204,10 +204,4 @@ Issues and pull requests are welcome. Please keep contributions consistent with 
 
 ---
 
-## License
-
-[Choose a license, e.g. MIT. Add a `LICENSE` file and name it here.]
-
----
-
 *For authorized security assessment and educational use only.*
