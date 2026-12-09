@@ -339,7 +339,7 @@ Issues and pull requests are welcome. Please keep contributions consistent with 
 
 ---
 
-## Authors
+## Author
 
 <a href="https://github.com/Leekesh01">Leekesh Suryavanshi</a> 
 
